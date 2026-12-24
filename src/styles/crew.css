@@ -1,0 +1,13 @@
+.crew{padding-inline:0;overflow:hidden}
+.crew .hd{padding:0 var(--pad);display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:38px;flex-wrap:wrap}
+.crew .hd>div:first-child{max-width:700px}
+.crew .lead{margin-top:16px}
+.arr{display:flex;gap:8px}
+.arr button{width:54px;height:54px;border:2px solid var(--ink);background:#fff;display:grid;place-items:center}
+.arr button:hover{background:var(--sun)}
+.arr svg{width:20px}
+#reel{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--pad) 14px;scroll-padding:0 var(--pad);scrollbar-width:thin;scrollbar-color:var(--indigo) var(--mist)}
+#reel article{flex:none;width:min(330px,76vw);scroll-snap-align:start}
+#reel .ph{aspect-ratio:3/4}
+#reel h3{margin:18px 0 6px}
+#reel p{color:var(--soft);font-size:16px}

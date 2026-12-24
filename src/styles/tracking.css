@@ -1,0 +1,35 @@
+.trk{background:var(--sky)}
+.trk .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:40px clamp(32px,6vw,90px);align-items:center}
+.trk p{color:var(--ink)}
+.trk form{display:flex;gap:0;margin:28px 0 14px;max-width:520px}
+.trk input{flex:1;min-height:56px;border:0;background:#fff;padding:0 18px;font-size:18px;font-weight:600;border-radius:0}
+.trk input:focus-visible{outline:3px solid var(--ink);outline-offset:0}
+.trk form button{background:var(--ink);color:#fff;border:0;font-weight:700;padding:0 26px}
+.trk form button:hover{background:var(--indigo)}
+.samples button{background:none;border:0;border-bottom:2px solid var(--ink);padding:0;margin-left:12px;min-height:44px;font-weight:700}
+.bill{background:#fff;padding:0}
+.bill .h{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:24px 28px;align-items:end;border-bottom:2px solid var(--ink)}
+.bill .h b{font-size:clamp(22px,2.2vw,31px);font-stretch:118%;line-height:1.1;display:block;letter-spacing:-.02em}
+.bill .h svg{height:46px;width:150px}
+.bill dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0;border-bottom:2px solid var(--ink)}
+.bill dl div{padding:14px 12px 14px 28px;border-left:1px solid var(--line)}
+.bill dl div:first-child{border:0}
+.bill dt{font-size:14px;color:var(--soft)}
+.bill dd{margin:0;font-weight:700;line-height:1.3}
+.bill ol{list-style:none;margin:0;padding:24px 28px 26px}
+.bill li{position:relative;padding:0 0 18px 34px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;color:#5E6289}
+.bill li::before{content:"";position:absolute;left:0;top:5px;width:15px;height:15px;border:3px solid var(--line);background:#fff;z-index:1}
+.bill li:not(:last-child)::after{content:"";position:absolute;left:6px;top:8px;bottom:-6px;width:3px;background:var(--line)}
+.bill li.d{color:var(--ink)}
+.bill li.d::before{background:var(--indigo);border-color:var(--indigo)}
+.bill li.d::after{background:var(--indigo)!important}
+.bill li.now{font-weight:700;color:var(--ink)}
+.bill li.now::before{background:var(--sun);border-color:var(--ink)}
+.bill li:last-child{padding-bottom:0}
+@media(max-width:860px){.trk .in{grid-template-columns:minmax(0,1fr)}
+.bill dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+.bill dl div,.bill .h,.bill ol{padding-left:18px;padding-right:12px}
+.bill dl div:nth-child(3){border-left:0}
+.bill dl div:nth-child(n+3){border-top:1px solid var(--line)}
+.bill .h svg{width:90px}
+}

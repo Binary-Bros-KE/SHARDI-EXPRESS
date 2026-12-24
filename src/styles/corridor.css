@@ -1,0 +1,15 @@
+.road .in{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(32px,5vw,80px)}
+.road .lead{margin:20px 0 40px}
+.road .ph{min-height:420px}
+.km{display:grid;grid-template-columns:104px minmax(0,1fr) 88px;align-items:center;gap:14px;margin:0 0 12px}
+.km b{font-size:17px}
+.km div{height:38px;position:relative}
+.km div i{display:flex;align-items:center;justify-content:flex-end;height:100%;background:var(--indigo);position:relative}
+.km div i::before{content:"";position:absolute;left:10px;right:86px;top:17px;height:4px;background:repeating-linear-gradient(90deg,#fff 0 16px,transparent 16px 30px)}
+.km svg{height:30px;margin-right:7px;flex:none;position:relative}
+.km em{font-style:normal;font-weight:700;font-size:18px;font-variant-numeric:tabular-nums}
+.note{font-size:14px;color:var(--soft);margin-top:20px}
+@media(max-width:860px){.road .in{grid-template-columns:minmax(0,1fr)}
+.km{grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;margin-bottom:16px}
+.km div{grid-column:1/-1;grid-row:2}
+}
