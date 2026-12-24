@@ -8,7 +8,7 @@ header nav a[aria-current]{border-bottom-color:var(--sun)!important}
 #menu{display:none;margin-left:auto;background:none;border:2px solid var(--ink);min-height:44px;padding:0 18px;font-weight:700}
 @media(max-width:960px){#menu{display:block}
 header{height:64px}
-.flag{width:138px;height:81px;margin-bottom:-17px}
+.flag{width:138px;height:81px;margin-bottom:-17px;position:relative;z-index:1}
 header nav{display:none;position:absolute;top:64px;left:0;right:0;background:var(--sun);flex-direction:column;align-items:stretch;gap:0;padding:34px var(--pad) 28px;height:calc(100dvh - 64px)}
 header.open nav{display:flex}
 header nav a:not(.btn){font-size:28px;font-stretch:118%;font-weight:700;padding:8px 0;border:0}
